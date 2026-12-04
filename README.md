@@ -1,3 +1,7 @@
+<div align="center">
+  <img src="https://raw.githubusercontent.com/Karthik3115/Karthik3115/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake"/>
+</div>
+
 # Hi, I'm Karthik K 👋
 
 <div align="center">
